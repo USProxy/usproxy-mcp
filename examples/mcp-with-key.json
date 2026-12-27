@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "usproxy": {
+      "url": "https://usproxy.io/api/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}

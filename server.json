@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.usproxy/mcp",
+  "title": "USProxy",
+  "description": "Ask for proxies in a chat: lines by country, state, city or provider, from your USProxy plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://usproxy.io/mcp-server",
+  "icons": [
+    {
+      "src": "https://usproxy.io/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://usproxy.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usproxy.io/api/mcp"
+    }
+  ]
+}

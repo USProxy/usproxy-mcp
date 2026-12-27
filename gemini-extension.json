@@ -1,0 +1,10 @@
+{
+  "name": "usproxy",
+  "version": "1.0.0",
+  "description": "Ask for proxies in a chat: lines by country, state, city or provider, from your USProxy plans.",
+  "mcpServers": {
+    "usproxy": {
+      "httpUrl": "https://usproxy.io/api/mcp"
+    }
+  }
+}
